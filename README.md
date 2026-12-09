@@ -40,3 +40,7 @@ To teach Claude Code the format, copy the folder `skill/read-sumula-context-file
 - [sumula.dev](https://sumula.dev/?utm_source=github&utm_medium=repo&utm_campaign=examples)
 
 Needs a free Gemini API key from Google AI Studio. No account. Nothing goes to Sumula unless you choose to send an error report.
+
+## License
+
+The skill in `skill/read-sumula-context-file/` is released under the MIT License (see its `LICENSE` file).

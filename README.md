@@ -43,4 +43,6 @@ Needs a free Gemini API key from Google AI Studio. No account. Nothing goes to S
 
 ## License
 
-The skill in `skill/read-sumula-context-file/` is released under the MIT License (see its `LICENSE` file).
+The skill in `skill/read-sumula-context-file/` and this README are released under the MIT License: see [LICENSE](LICENSE).
+
+The files in `examples/` quote third-party videos. The code and words they contain belong to the videos' authors and are not covered by this license.

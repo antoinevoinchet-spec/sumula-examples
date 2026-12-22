@@ -10,11 +10,13 @@ Coding tutorials show their code on screen, and the instructor rarely reads it a
 
 | Method | Exact items found (code blocks, commands, file names) |
 | --- | --- |
-| YouTube transcript alone | 35 in total, a median of 1 per video |
-| Sumula file | about 200 to 227, depending on the run |
-| Gemini without Sumula | 272 in one run |
+| YouTube transcript alone | 24 in total, a median of 1 per video |
+| Sumula file | about 214 to 245, depending on the run |
+| Gemini without Sumula | 306 in one run |
 
 In that run, Gemini on its own found more than Sumula. The method, the limits and that result are on https://sumula.dev/proof.
+
+Corrected on 22 December 2026: the first version of this table gave 35, about 200 to 227, and 272. The correction widened the gap in Gemini’s favor. Details on the [Proof page](https://sumula.dev/proof).
 
 ## What is a Sumula context file?
 
